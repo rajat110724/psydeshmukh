@@ -1,0 +1,267 @@
+{
+	"JsonData":
+	{
+		"GlassType":
+		[
+			{"id":"1","Values":"ARC"},
+			{"id":"2","Values":"Bifocal"},
+			{"id":"3","Values":"Constant"},
+			{"id":"4","Values":"Distance"},
+			{"id":"5","Values":"kryptoc Bifocal"},
+			{"id":"6","Values":"Near"},
+			{"id":"7","Values":"Photochromatic"},
+			{"id":"8","Values":"Progressive"},
+			{"id":"9","Values":"Saperate Glasses for each Distance and Near"},
+			{"id":"10","Values":"White"}
+		],
+
+	"Uses":
+		[
+			{"id":"1","Values":"Near"},
+			{"id":"2","Values":"Distance"},
+			{"id":"3","Values":"Constant"}
+		], 
+
+	"VA":
+		[
+			{"id":"1","Values":"6\/6"},
+			{"id":"2","Values":"6\/9"},
+			{"id":"3","Values":"6\/12"},
+			{"id":"4","Values":"6\/18"},
+			{"id":"5","Values":"6\/24"},
+			{"id":"6","Values":"6\/36"},
+			{"id":"7","Values":"6\/60"},
+			{"id":"8","Values":"C\/F. 3 MTR"},
+			{"id":"9","Values":"C\/F. 2 MTR"},
+			{"id":"10","Values":"C\/F. 1 MTR"},
+			{"id":"11","Values":"C\/F. 2 Feet"},
+			{"id":"12","Values":"C\/F. 1 Feet"},
+			{"id":"13","Values":"H\/M +"},
+			{"id":"14","Values":"PR +"},
+			{"id":"15","Values":"PR Defect"},
+			{"id":"16","Values":"No PL"}
+		],	
+
+	"SPH":
+		[
+			{"Values":"PL"},{"Values":"+0.25"},{"Values":"+0.50"},{"Values":"+0.75"},
+			{"Values":"+1.00"},{"Values":"+1.25"},{"Values":"+1.50"},{"Values":"+1.75"},
+			{"Values":"+2.00"},{"Values":"+2.25"},{"Values":"+2.50"},{"Values":"+2.75"},
+			{"Values":"+3.00"},{"Values":"+3.25"},{"Values":"+3.50"},{"Values":"+3.75"},
+			{"Values":"+4.00"},{"Values":"+4.25"},{"Values":"+4.50"},{"Values":"+4.75"},
+			{"Values":"+5.00"},{"Values":"+5.25"},{"Values":"+5.50"},{"Values":"+5.75"},
+			{"Values":"+6.00"},{"Values":"+6.25"},{"Values":"+6.50"},{"Values":"+6.75"},
+			{"Values":"+7.00"},{"Values":"+7.25"},{"Values":"+7.50"},{"Values":"+7.75"},
+			{"Values":"+8.00"},{"Values":"+8.25"},{"Values":"+8.50"},{"Values":"+8.75"},
+			{"Values":"+9.00"},{"Values":"+9.25"},{"Values":"+9.50"},{"Values":"+9.75"},
+			{"Values":"+10.00"},{"Values":"+10.25"},{"Values":"+10.50"},{"Values":"+10.75"},
+			{"Values":"+11.00"},{"Values":"+11.25"},{"Values":"+11.50"},{"Values":"+11.75"},
+			{"Values":"+12.00"},{"Values":"+12.25"},{"Values":"+12.50"},{"Values":"+12.75"},
+			{"Values":"+13.00"},{"Values":"+13.25"},{"Values":"+13.50"},{"Values":"+13.75"},
+			{"Values":"+14.00"},{"Values":"+14.25"},{"Values":"+14.50"},{"Values":"+14.75"},
+			{"Values":"+15.00"},{"Values":"+15.25"},{"Values":"+15.50"},{"Values":"+15.75"},
+			{"Values":"+16.00"},{"Values":"+16.25"},{"Values":"+16.50"},{"Values":"+16.75"},
+			{"Values":"+17.00"},{"Values":"+17.25"},{"Values":"+17.50"},{"Values":"+17.75"},
+			{"Values":"+18.00"},{"Values":"+18.25"},{"Values":"+18.50"},{"Values":"+18.75"},
+			{"Values":"+19.00"},{"Values":"+19.25"},{"Values":"+19.50"},{"Values":"+19.75"},
+			{"Values":"+20.00"},
+			{"Values":"-0.25"},{"Values":"-0.50"},{"Values":"-0.75"},
+			{"Values":"-1.00"},{"Values":"-1.25"},{"Values":"-1.50"},{"Values":"-1.75"},
+			{"Values":"-2.00"},{"Values":"-2.25"},{"Values":"-2.50"},{"Values":"-2.75"},
+			{"Values":"-3.00"},{"Values":"-3.25"},{"Values":"-3.50"},{"Values":"-3.75"},
+			{"Values":"-4.00"},{"Values":"-4.25"},{"Values":"-4.50"},{"Values":"-4.75"},
+			{"Values":"-5.00"},{"Values":"-5.25"},{"Values":"-5.50"},{"Values":"-5.75"},
+			{"Values":"-6.00"},{"Values":"-6.25"},{"Values":"-6.50"},{"Values":"-6.75"},
+			{"Values":"-7.00"},{"Values":"-7.25"},{"Values":"-7.50"},{"Values":"-7.75"},
+			{"Values":"-8.00"},{"Values":"-8.25"},{"Values":"-8.50"},{"Values":"-8.75"},
+			{"Values":"-9.00"},{"Values":"-9.25"},{"Values":"-9.50"},{"Values":"-9.75"},
+			{"Values":"-10.00"},{"Values":"-10.25"},{"Values":"-10.50"},{"Values":"-10.75"},
+			{"Values":"-11.00"},{"Values":"-11.25"},{"Values":"-11.50"},{"Values":"-11.75"},
+			{"Values":"-12.00"},{"Values":"-12.25"},{"Values":"-12.50"},{"Values":"-12.75"},
+			{"Values":"-13.00"},{"Values":"-13.25"},{"Values":"-13.50"},{"Values":"-13.75"},
+			{"Values":"-14.00"},{"Values":"-14.25"},{"Values":"-14.50"},{"Values":"-14.75"},
+			{"Values":"-15.00"},{"Values":"-15.25"},{"Values":"-15.50"},{"Values":"-15.75"},
+			{"Values":"-16.00"},{"Values":"-16.25"},{"Values":"-16.50"},{"Values":"-16.75"},
+			{"Values":"-17.00"},{"Values":"-17.25"},{"Values":"-17.50"},{"Values":"-17.75"},
+			{"Values":"-18.00"},{"Values":"-18.25"},{"Values":"-18.50"},{"Values":"-18.75"},
+			{"Values":"-19.00"},{"Values":"-19.25"},{"Values":"-19.50"},{"Values":"-19.75"},
+			{"Values":"-20.00"}
+		],
+
+	"CYL":
+		[
+			{"Values":"PL"},{"Values":"+0.25"},{"Values":"+0.50"},{"Values":"+0.75"},
+			{"Values":"+1.00"},{"Values":"+1.25"},{"Values":"+1.50"},{"Values":"+1.75"},
+			{"Values":"+2.00"},{"Values":"+2.25"},{"Values":"+2.50"},{"Values":"+2.75"},
+			{"Values":"+3.00"},{"Values":"+3.25"},{"Values":"+3.50"},{"Values":"+3.75"},
+			{"Values":"+4.00"},{"Values":"+4.25"},{"Values":"+4.50"},{"Values":"+4.75"},
+			{"Values":"+5.00"},{"Values":"+5.25"},{"Values":"+5.50"},{"Values":"+5.75"},
+			{"Values":"+6.00"},{"Values":"+6.25"},{"Values":"+6.50"},{"Values":"+6.75"},
+			{"Values":"+7.00"},{"Values":"+7.25"},{"Values":"+7.50"},{"Values":"+7.75"},
+			{"Values":"+8.00"},{"Values":"+8.25"},{"Values":"+8.50"},{"Values":"+8.75"},
+			{"Values":"+9.00"},{"Values":"+9.25"},{"Values":"+9.50"},{"Values":"+9.75"},
+			{"Values":"+10.00"},{"Values":"+10.25"},{"Values":"+10.50"},{"Values":"+10.75"},
+			{"Values":"+11.00"},{"Values":"+11.25"},{"Values":"+11.50"},{"Values":"+11.75"},
+			{"Values":"+12.00"},{"Values":"+12.25"},{"Values":"+12.50"},{"Values":"+12.75"},
+			{"Values":"+13.00"},{"Values":"+13.25"},{"Values":"+13.50"},{"Values":"+13.75"},
+			{"Values":"+14.00"},{"Values":"+14.25"},{"Values":"+14.50"},{"Values":"+14.75"},
+			{"Values":"+15.00"},{"Values":"+15.25"},{"Values":"+15.50"},{"Values":"+15.75"},
+			{"Values":"+16.00"},{"Values":"+16.25"},{"Values":"+16.50"},{"Values":"+16.75"},
+			{"Values":"+17.00"},{"Values":"+17.25"},{"Values":"+17.50"},{"Values":"+17.75"},
+			{"Values":"+18.00"},{"Values":"+18.25"},{"Values":"+18.50"},{"Values":"+18.75"},
+			{"Values":"+19.00"},{"Values":"+19.25"},{"Values":"+19.50"},{"Values":"+19.75"},
+			{"Values":"+20.00"},
+			{"Values":"-0.25"},{"Values":"-0.50"},{"Values":"-0.75"},
+			{"Values":"-1.00"},{"Values":"-1.25"},{"Values":"-1.50"},{"Values":"-1.75"},
+			{"Values":"-2.00"},{"Values":"-2.25"},{"Values":"-2.50"},{"Values":"-2.75"},
+			{"Values":"-3.00"},{"Values":"-3.25"},{"Values":"-3.50"},{"Values":"-3.75"},
+			{"Values":"-4.00"},{"Values":"-4.25"},{"Values":"-4.50"},{"Values":"-4.75"},
+			{"Values":"-5.00"},{"Values":"-5.25"},{"Values":"-5.50"},{"Values":"-5.75"},
+			{"Values":"-6.00"},{"Values":"-6.25"},{"Values":"-6.50"},{"Values":"-6.75"},
+			{"Values":"-7.00"},{"Values":"-7.25"},{"Values":"-7.50"},{"Values":"-7.75"},
+			{"Values":"-8.00"},{"Values":"-8.25"},{"Values":"-8.50"},{"Values":"-8.75"},
+			{"Values":"-9.00"},{"Values":"-9.25"},{"Values":"-9.50"},{"Values":"-9.75"},
+			{"Values":"-10.00"},{"Values":"-10.25"},{"Values":"-10.50"},{"Values":"-10.75"},
+			{"Values":"-11.00"},{"Values":"-11.25"},{"Values":"-11.50"},{"Values":"-11.75"},
+			{"Values":"-12.00"},{"Values":"-12.25"},{"Values":"-12.50"},{"Values":"-12.75"},
+			{"Values":"-13.00"},{"Values":"-13.25"},{"Values":"-13.50"},{"Values":"-13.75"},
+			{"Values":"-14.00"},{"Values":"-14.25"},{"Values":"-14.50"},{"Values":"-14.75"},
+			{"Values":"-15.00"},{"Values":"-15.25"},{"Values":"-15.50"},{"Values":"-15.75"},
+			{"Values":"-16.00"},{"Values":"-16.25"},{"Values":"-16.50"},{"Values":"-16.75"},
+			{"Values":"-17.00"},{"Values":"-17.25"},{"Values":"-17.50"},{"Values":"-17.75"},
+			{"Values":"-18.00"},{"Values":"-18.25"},{"Values":"-18.50"},{"Values":"-18.75"},
+			{"Values":"-19.00"},{"Values":"-19.25"},{"Values":"-19.50"},{"Values":"-19.75"},
+			{"Values":"-20.00"}
+		],
+
+	"NearAdd":
+		[
+			{"Values":"+0.00"},{"Values":"+0.50"},{"Values":"+0.75"},{"Values":"+1.00"},
+			{"Values":"+1.25"},{"Values":"+1.50"},{"Values":"+1.75"},{"Values":"+2.00"},
+			{"Values":"+2.25"},{"Values":"+2.50"},{"Values":"+2.75"},{"Values":"+3.00"},
+			{"Values":"+3.25"},{"Values":"+3.50"}
+		],
+
+	"NV":
+		[
+			{"Values":"N6"},{"Values":"N8"},{"Values":"N10"},{"Values":"N12"},
+			{"Values":"N18"},{"Values":"N36"},{"Values":"NI"}
+		],
+
+	"OcularMov":
+		[
+			{"Values":"Normal"},{"Values":"Eye Parallel"},{"Values":"ACDS"},{"Values":"ACCS"},
+			{"Values":"Rt Exo"},{"Values":"Rt Eso"},{"Values":"Adduction Restricted"},
+			{"Values":"Abduction Restricted"},{"Values":"Divergent"},{"Values":"Nystagmus"}
+		],
+
+	"Lids":
+		[
+			{"Values":"Flat"},{"Values":"Meibomitis"},{"Values":"Lid Edema"},{"Values":"Blepharitis"},
+			{"Values":"Chalazion"},{"Values":"Stye"},{"Values":"Wart"},{"Values":"SubtarsalFB"},
+			{"Values":"ECCHYMOSIS"},{"Values":"Mild Ptosis"},{"Values":"Moderate Ptosis"},
+			{"Values":"Severe Ptosis"},{"Values":"Periorbital Swelling ++"},{"Values":"Lid Crusting"},
+			{"Values":"Dermatitis"},{"Values":"Lid Abscess"}
+		],
+
+	"Conjunctiva":
+		[
+			{"Values":"Normal"},{"Values":"Congestion"},{"Values":"CCC"},{"Values":"Congestion and CCC"},
+			{"Values":"Conj. Cyst"},{"Values":"Nasal Pterygium"},{"Values":"Temporal Pterygium"},
+			{"Values":"Pingucula"},{"Values":"Bitots Spot"},{"Values":"Phlycten"},{"Values":"Mole"},
+			{"Values":"Bleb"},{"Values":"Dryness"},{"Values":"Muddy"},{"Values":"Subconjunctival Haemorrhage"},
+			{"Values":"N + T Pterygium"},{"Values":"Chemosis"},{"Values":"Nodule"},
+			{"Values":"Conj. Tear"},{"Values":"Conj. FB"}
+		],
+
+	"Cornea":
+		[
+			{"Values":"Bright and Clear"},{"Values":"Corneal Bullae"},{"Values":"S.P.K."},{"Values":"S.K"},
+			{"Values":"Old C.O"},{"Values":"Numular Keratitis"},{"Values":"Arcus Senilis"},
+			{"Values":"Stromal Keratitis"},{"Values":"Ulcer"},{"Values":"Hipoid Keratopathy"},{"Values":"Band Keratopathy"},
+			{"Values":"Dendrites"},{"Values":"Abrasion"},{"Values":"Corneal Edema"},{"Values":"Foreign Body"},
+			{"Values":"Degeneration Distrophy"},{"Values":"PBK"},{"Values":"Pannus"},
+			{"Values":"Ant.Staphyloma"},{"Values":"Anterior Synechia"},{"Values":"K.P."},
+			{"Values":"Adherent Leucoma"},{"Values":"Folds in D.M"}
+		],
+
+	"AntChamber":
+		[
+			{"Values":"Normal Depth"},{"Values":"Shallow"},{"Values":"Deep"},
+			{"Values":"Hypopyon"},{"Values":"Hyphema"},{"Values":"Irregular"}
+		],	
+
+	"Iris":
+		[
+			{"Values":"Colour and Pattern Normal"},{"Values":"C/P Altered"},
+			{"Values":"Atropic Patches"},{"Values":"Coloboma"},{"Values":"Typical Coloboma"},
+			{"Values":"Neovascularisation"},{"Values":"Iridotomy"}
+		],
+
+	"Pupil":
+		[
+			{"Values":"NSRL"},{"Values":"RAPD"},{"Values":"N S Slugish"},
+			{"Values":"Middialated NRV"},{"Values":"Dialated NRV"},
+			{"Values":"Dialated and Fixed"},{"Values":"Irregular"},{"Values":"Posterior Synechia"},
+			{"Values":"Semidilated"}
+		],
+
+	"Lens":
+		[
+			{"Values":"Congenital"},{"Values":"Developmental"},{"Values":"Hypermature"},
+			{"Values":"Early Cataract"},{"Values":"Transparent"},
+			{"Values":"Mature Cataract"},{"Values":"Advance Cataract"},
+			{"Values":"PseudoPhakia"},{"Values":"Subluxated"},{"Values":"Aphakia"},
+			{"Values":"I/P over lens ++"},{"Values":"Iris Capture"},{"Values":"Neuclear Cataract"},
+			{"Values":"Complicated Cataract"},{"Values":"Iris Capture"}
+		],
+
+	"Lens2":
+		[
+			{"Values":"Nuclear Sclerosis"},{"Values":"Post Subcapsular"},{"Values":"NSC Gr"},
+			{"Values":"PSC Gr"},{"Values":"Cortical"},
+			{"Values":"NSC Gr + PSC Gr"},{"Values":"PCO"},
+			{"Values":"N+PSC"},{"Values":"POSTERIOR POLAR"}
+		],	
+
+	"NLP":
+		[
+			{"Values":"No Regurgitation"},{"Values":"Purulent Regurgitation"},
+			{"Values":"Mucoloid Regurgitation"},
+			{"Values":"Mucocele"},{"Values":"Swelling Over Sac Area"},
+			{"Values":"Lacrimal Sac Abscess"}
+		],
+
+	"TreatType":
+		[
+			{"Values":"CAP"},{"Values":"TAB"},{"Values":"SYRUP"},
+			{"Values":"DROP"},{"Values":"INJ"},{"Values":"OINT"}
+		],
+
+	"TreatDose":
+		[
+			{"Values":"1"},{"Values":"2"},{"Values":"3"},{"Values":"4"},{"Values":"5"}
+		],
+
+	"TreatFreq":
+		[
+			{"Values":"T.D.S"},{"Values":"O.D."},{"Values":"B.D."},{"Values":"8 TAP"},
+			{"Values":"6 TAP"},{"Values":"4 TAP"},{"Values":"3 TAP"},{"Values":"2 TAP"},
+			{"Values":"1 TAP"}
+		],
+
+	"TreatDur":
+		[
+			{"Values":"X 2 DAYS"},{"Values":"X 3 DAYS"},{"Values":"X 4 DAYS"},{"Values":"X 5 DAYS"},
+			{"Values":"X 6 DAYS"},{"Values":"X 7 DAYS"},{"Values":"X 10 DAYS"},{"Values":"X 15 DAYS"},
+			{"Values":"X 20 DAYS"},{"Values":"X 30 DAYS"},{"Values":"X 45 DAYS"},{"Values":"X 2 MONTHS"},
+			{"Values":"X 2 MONTHS"},{"Values":"X 3 MONTHS"},{"Values":"X 4 MONTHS"},{"Values":"X 5 MONTHS"},
+			{"Values":"X 6 MONTHS"}
+		],
+
+	"TreatEye":
+		[
+			{"Values":"RE"},{"Values":"BE"},{"Values":"LE"}
+		]																					
+	}
+}

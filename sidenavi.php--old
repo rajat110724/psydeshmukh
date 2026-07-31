@@ -1,0 +1,346 @@
+<?php 
+$user_id = $_SESSION['Admin']['id'];
+$sql77 = "SELECT * FROM tbl_users WHERE id='$user_id'";
+$row77 = getRecord($sql77);
+ ?>
+<div id="layout-sidenav" class="layout-sidenav sidenav sidenav-vertical bg-white logo-dark">
+                <!-- Brand demo (see assets/css/demo/demo.css) -->
+                <div class="app-brand demo">
+                    <span class="app-brand-logo demo">
+                        <img src="logonewfinal.jpg" alt="Brand Logo" class="img-fluid" style="width: 110px;">
+                    </span>
+                  <!--   <a href="dashboard.php" class="app-brand-text demo sidenav-text font-weight-normal ml-2">Netra Deep</a> -->
+                    <a href="javascript:" class="layout-sidenav-toggle sidenav-link text-large ml-auto">
+                        <i class="ion ion-md-menu align-middle"></i>
+                    </a>
+                </div>
+                <div class="sidenav-divider mt-0"></div>
+ <ul class="sidenav-inner py-1">
+
+                    
+                    
+
+                    <!-- Layouts -->
+                    <li class="sidenav-divider mb-1"></li>
+                    <li class="sidenav-header small font-weight-semibold">Hospital Management</li>
+                    <li class="sidenav-item <?php if($MainPage=='Dashboard') {?> open active <?php } ?>">
+<a href="dashboard.php" class="sidenav-link">
+<i class="sidenav-icon feather icon-home"></i>
+<div>Dashboard</div>
+<?php if($Page=='Dashboard') {?>
+<div class="pl-1 ml-auto">
+<span class="badge badge-dot badge-primary"></span>
+</div>
+<?php } ?>
+</a>
+</li>
+
+<li class="sidenav-item <?php if($MainPage=='Master') {?> open active <?php } ?>">
+                        <a href="javascript:" class="sidenav-link sidenav-toggle">
+                            <i class="sidenav-icon feather icon-activity"></i>
+                            <div>MASTER</div>
+                        </a>
+                        <ul class="sidenav-menu">
+                            <li class="sidenav-item"><a href="usermaster.php" class="sidenav-link">
+                                <div>User Master</div>
+                                <?php if($Page=='User-Master') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+                               <!--  <li class="sidenav-item"><a href="bedmaster.php" class="sidenav-link">
+                                    <div>Bed Master</div>
+                                    <?php if($Page=='Bed-Master') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> -->
+                                
+                            <li class="sidenav-item"><a href="treatmentmaster.php" class="sidenav-link">
+                                    <div>Disease Wise Treatment</div>
+                                    <?php if($Page=='Disease-Treatment') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+
+                                 <li class="sidenav-item"><a href="packagemaster.php" class="sidenav-link">
+                                    <div>Package Master</div>
+                                    <?php if($Page=='Package-Master') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>  
+
+                               <li class="sidenav-item"><a href="addprocedure.php" class="sidenav-link">
+                                    <div>Procedure Master</div>
+                                    <?php if($Page=='Procedure-Master') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+
+                                <li class="sidenav-item"><a href="surgery-notes-master.php" class="sidenav-link">
+                                    <div>O.T. Notes Master</div>
+                                    <?php if($Page=='Surgery-Notes-Master') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+
+                                <li class="sidenav-item"><a href="addlens.php" class="sidenav-link">
+                                    <div>Lens Master</div>
+                                    <?php if($Page=='Lens-Master') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>  
+                            
+                            
+                        </ul>
+                    </li>
+       
+                    <li class="sidenav-item <?php if($MainPage=='OPD') {?> open active <?php } ?>">
+                        <a href="javascript:" class="sidenav-link sidenav-toggle">
+                            <i class="sidenav-icon feather icon-activity"></i>
+                            <div>OPD</div>
+                        </a>
+                        <ul class="sidenav-menu">
+                           
+                                <!-- <li class="sidenav-item"><a href="#" class="sidenav-link">
+                                    <div>Appointment Booking</div>
+                                </a></li> -->
+                           
+                            <li class="sidenav-item"><a href="queuemanagement.php" class="sidenav-link">
+                                    <div>OPD Queue Management</div>
+                                     <?php if($Page=='Queue-Management') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+                                <li class="sidenav-item"><a href="new-patient-lists.php" class="sidenav-link">
+                                    <div>New Patient</div>
+                                    <?php if($Page=='New-Patient') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+                             <li class="sidenav-item"><a href="opdreceipt.php" class="sidenav-link">
+                                    <div>OPD Receipt</div>
+                                    <?php if($Page=='OPD-Receipt') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+                            <!--<li class="sidenav-item"><a href="treatement-form.php" class="sidenav-link">
+                                    <div>OPD Treatment</div>
+                                    <?php if($Page=='OPD-Treatment') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> -->
+                            
+                        </ul>
+                    </li>
+                    
+                    
+                   
+                     <li class="sidenav-item<?php if($MainPage=='IPD') {?> open active <?php } ?>">
+                        <a href="javascript:" class="sidenav-link sidenav-toggle">
+                            <i class="sidenav-icon feather icon-book"></i>
+                            <div>IPD</div>
+                        </a>
+                        <ul class="sidenav-menu">
+                         <!--  <li class="sidenav-item"><a href="#" class="sidenav-link">
+                                    <div>O.T Schedule</div>
+                                </a></li>  -->
+                            <li class="sidenav-item"><a href="view-dischargecard.php" class="sidenav-link">
+                                    <div>Dischage Card</div>
+                                    <?php if($Page=='Dischage-Card') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+                           <!--  <li class="sidenav-item"><a href="ipd-registration.php" class="sidenav-link">
+                                    <div>IPD</div>
+                                     <?php if($Page=='IPD-Receipt') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> -->
+                            <li class="sidenav-item"><a href="view-ipd-bills.php" class="sidenav-link">
+                                    <div>Bill</div>
+                                    <?php if($Page=='Bill') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+                                 <li class="sidenav-item"><a href="ipd-receipt.php" class="sidenav-link">
+                                    <div>IPD Receipt</div>
+                                     <?php if($Page=='IPD-Receipt') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+                                
+                        </ul>
+                    </li>
+
+                     <li class="sidenav-item<?php if($MainPage=='Optical') {?> open active <?php } ?>">
+                        <a href="javascript:" class="sidenav-link sidenav-toggle">
+                            <i class="sidenav-icon feather icon-book"></i>
+                            <div>Optical</div>
+                        </a>
+                        <ul class="sidenav-menu">
+                           <!--  <li class="sidenav-item"><a href="item-type.php" class="sidenav-link">
+                                    <div>Item Type</div>
+                                    <?php if($Page=='Item-Type') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> -->
+                            <li class="sidenav-item"><a href="item-master.php" class="sidenav-link">
+                                    <div>Item Master</div>
+                                    <?php if($Page=='Item-Master') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+                           <li class="sidenav-item"><a href="create-sale-bill.php" class="sidenav-link">
+                                    <div>Sale Bill</div>
+                                     <?php if($Page=='Sale-Bill') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+                            <li class="sidenav-item"><a href="make-order.php" class="sidenav-link">
+                                    <div>Make Order</div>
+                                    <?php if($Page=='Make-Order') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+
+                           <li class="sidenav-item"><a href="view-optical-receipts.php" class="sidenav-link">
+                                    <div>Receipt</div>
+                                    <?php if($Page=='Optical-Receipt') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>      
+                                
+                        </ul>
+                    </li>
+
+                   <li class="sidenav-item<?php if($MainPage=='Report') {?> open active <?php } ?>">
+                        <a href="javascript:" class="sidenav-link sidenav-toggle" data-toggle="tooltip" title="Student Information System">
+                            <i class="sidenav-icon feather icon-book"></i>
+                            <div>REPORT</div>
+                        </a>
+                        <ul class="sidenav-menu">
+                           
+                           <li class="sidenav-item"><a href="opd-patient-report.php" class="sidenav-link">
+                                <div>OPD Patient Report</div>
+                                    <?php if($Page=='OPD-Patient-Report') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+
+                                <li class="sidenav-item"><a href="opd-patient-report-consodilated.php" class="sidenav-link">
+                                <div>OPD Patient Report (CONSODILATED)</div>
+                                    <?php if($Page=='OPD-Patient-Report-Consodilated') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li>
+
+                                <li class="sidenav-item"><a href="ipd-patient-report.php" class="sidenav-link">
+                                    <div>IPD Patient Report</div>
+                                    <?php if($Page=='IPD-Patient-Report') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+
+                                <li class="sidenav-item"><a href="ipd-patient-report-consodilated.php" class="sidenav-link">
+                                    <div>IPD Patient Report (CONSODILATED)</div>
+                                    <?php if($Page=='IPD-Patient-Report-Consodilated') {?>
+                                <div class="pl-1 ml-auto">
+                                <span class="badge badge-dot badge-primary"></span>
+                                </div>
+                                <?php } ?>
+                                </a></li> 
+                           
+                        </ul>
+                    </li>
+                   
+                  
+                    
+                    <li class="sidenav-item">
+                        <a href="javascript:" class="sidenav-link sidenav-toggle">
+                            <i class="sidenav-icon feather icon-shopping-cart"></i>
+                            <div>UTILITY</div>
+                        </a>
+                        <ul class="sidenav-menu">
+                            <li class="sidenav-item"><a href="backup.php" class="sidenav-link">
+                                    <div>Data Backup</div>
+                                </a></li>
+                       
+                        </ul>
+                    </li>
+
+                   <li class="sidenav-item <?php if($MainPage=='Account') {?> open active <?php } ?>">
+<a href="javascript:" class="sidenav-link sidenav-toggle">
+<i class="sidenav-icon feather icon-lock"></i>
+<div>Account Settings</div>
+</a>
+<ul class="sidenav-menu">
+<li class="sidenav-item ">
+<a href="change-password.php" class="sidenav-link">
+<div><i class="feather icon-unlock text-muted"></i> Change Password</div>
+<?php if($Page=='Change-Password') {?>
+<div class="pl-1 ml-auto">
+<span class="badge badge-dot badge-primary"></span>
+</div>
+<?php } ?>
+</a>
+</li>
+<li class="sidenav-item">
+<a href="logout.php" class="sidenav-link">
+<div><i class="feather icon-power text-danger"></i> Log Out</div>
+</a>
+</li>
+</ul>
+</li>
+                  
+                 
+
+                   
+                   
+                                       
+                </ul>
+                 </div>

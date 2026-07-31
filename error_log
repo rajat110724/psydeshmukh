@@ -1,0 +1,6 @@
+[06-Dec-2025 10:45:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gssnagpu/public_html/hospsoft.in/psydeshmukh/backup.php:5
+Stack trace:
+#0 /home/gssnagpu/public_html/hospsoft.in/psydeshmukh/backup.php(5): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'psydeshmukh')
+#1 /home/gssnagpu/public_html/hospsoft.in/psydeshmukh/backup.php(73): dbbackup('localhost', 'root', '', 'psydeshmukh')
+#2 {main}
+  thrown in /home/gssnagpu/public_html/hospsoft.in/psydeshmukh/backup.php on line 5

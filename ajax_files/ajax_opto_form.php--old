@@ -1,0 +1,240 @@
+<?php 
+session_start();
+include_once '../config.php';
+$user_id = $_SESSION['Admin']['id'];
+$CurrDate = date('dmY');
+if($_REQUEST['action'] == 'Save'){
+$MrdNo = addslashes(trim($_REQUEST['MrdNo']));
+$PatientId = addslashes(trim($_REQUEST['PatientId']));
+if($_REQUEST['VisitDate'] == ''){
+   $VisitDate =  addslashes(trim($_REQUEST['VisitDate2']));
+}
+else{
+  $VisitDate = addslashes(trim($_REQUEST['VisitDate']));  
+}
+//echo  $VisitDate;exit();
+$Fname = addslashes(trim($_REQUEST['Fname']));
+$Mname = addslashes(trim($_REQUEST['Mname']));
+$Lname = addslashes(trim($_REQUEST['Lname']));
+$Age = addslashes(trim($_REQUEST['Age']));
+$Gender = addslashes(trim($_REQUEST['Gender']));
+$Phone = addslashes(trim($_REQUEST['Phone']));
+$EmailId = addslashes(trim($_REQUEST['EmailId']));
+$Address = addslashes(trim($_REQUEST['Address']));
+$City = addslashes(trim($_REQUEST['City']));
+$RelativeComes = addslashes(trim($_REQUEST['RelativeComes']));
+$RelativeName = addslashes(trim($_REQUEST['RelativeName']));
+$Relationship = addslashes(trim($_REQUEST['Relationship']));
+$PatientWilling = addslashes(trim($_REQUEST['PatientWilling']));
+$Prognosis = addslashes(trim($_REQUEST['Prognosis']));
+$DSH = addslashes(trim($_REQUEST['DSH']));
+$Admission = addslashes(trim($_REQUEST['Admission']));
+$FollowUp = addslashes(trim($_REQUEST['FollowUp']));
+$Irregular = addslashes(trim($_REQUEST['Irregular']));
+$Medication = addslashes(trim($_REQUEST['Medication']));
+$Notes = addslashes(trim($_REQUEST['Notes']));
+$Notorious = addslashes(trim($_REQUEST['Notorious']));
+$NotoriousChk = addslashes(trim($_REQUEST['NotoriousChk']));
+$FollowUpDate = addslashes(trim($_REQUEST['FollowUpDate']));
+$Remark = addslashes(trim($_REQUEST['Remark']));
+$SpecialNote = addslashes(trim($_REQUEST['SpecialNote']));
+$CreatedDate = date('Y-m-d');
+$CreatedTime = date('h:i a');
+$PatientName = $Fname." ".$Mname." ".$Lname;
+$number = count($_POST["TreatName1"]);
+$VisitNo = addslashes(trim($_POST['VisitNo']));
+$Consultant = 1;
+$Status = 1;
+$ModifiedBy = 1;
+$ModifiedDate = null;
+$sql2 = "SELECT * FROM tbl_patients WHERE MrdNo='$MrdNo'";
+$rncnt2 = getRow($sql2);
+if($rncnt2 > 0){}
+	else{
+		try{
+		$sql = "INSERT INTO tbl_patients (srno,MrdNo,PatientName,Suffix,Fname,Mname,Lname,Gender,Dob,Age,Phone,Phone2,EmailId,City,State,Address,Consultant,ConsultantName,Fees,PayMode,RefBy,Status,CreatedBy,CreatedDate,ModifiedBy,ModifiedDate) VALUES (:srno,:MrdNo,:PatientName,:Suffix,:Fname,:Mname,:Lname,:Gender,:Dob,:Age,:Phone,:Phone2,:EmailId,:City,:State,:Address,:Consultant,:ConsultantName,:Fees,:PayMode,:RefBy,:Status,:CreatedBy,:CreatedDate,:ModifiedBy,:ModifiedDate)";
+$stmt = $conn->prepare($sql);
+$stmt->bindParam(':srno', $MrdNo);
+$stmt->bindParam(':MrdNo', $MrdNo);
+$stmt->bindParam(':PatientName', $PatientName);
+$stmt->bindParam(':Suffix', $Suffix);
+$stmt->bindParam(':Fname', $Fname);
+$stmt->bindParam(':Mname', $Mname);
+$stmt->bindParam(':Lname', $Lname);
+$stmt->bindParam(':Gender', $Gender);
+$stmt->bindParam(':Dob', $Dob);
+$stmt->bindParam(':Age', $Age);
+$stmt->bindParam(':Phone', $Phone);
+$stmt->bindParam(':Phone2', $Phone2);
+$stmt->bindParam(':EmailId', $EmailId);
+$stmt->bindParam(':City', $City);
+$stmt->bindParam(':State', $State);
+$stmt->bindParam(':Address', $Address);
+$stmt->bindParam(':Consultant', $Consultant);
+$stmt->bindParam(':ConsultantName', $ConsultantName);
+$stmt->bindParam(':Fees', $Fees);
+$stmt->bindParam(':PayMode', $PayMode);
+$stmt->bindParam(':RefBy', $RefBy);
+$stmt->bindParam(':Status', $Status);
+$stmt->bindParam(':CreatedBy', $user_id);
+$stmt->bindParam(':CreatedDate', $CreatedDate);
+$stmt->bindParam(':ModifiedBy', $ModifiedBy);
+$stmt->bindParam(':ModifiedDate', $ModifiedDate);
+if ($stmt->execute()) {}
+}
+catch (PDOException $e) {
+    echo 'Connection failed: ' . $e->getMessage();
+}
+}
+
+
+$sql6 ="SELECT * FROM tbl_visits WHERE MrdNo='$MrdNo'AND VisitDate='$VisitDate'";
+$rncnt4 = getRow($sql6);
+if($rncnt4 > 0){}
+else{    
+    try{
+    $sql = "INSERT INTO tbl_visits (MrdNo,PatientName,VisitDate,VisitNo) VALUES (:MrdNo,:PatientName,:VisitDate,:VisitNo)";
+$stmt = $conn->prepare($sql);
+$stmt->bindParam(':MrdNo', $MrdNo);
+$stmt->bindParam(':PatientName', $PatientName);
+$stmt->bindParam(':VisitDate', $VisitDate);
+$stmt->bindParam(':VisitNo', $VisitNo);
+if ($stmt->execute()) {
+
+}}
+catch (PDOException $e) {
+    echo 'Connection failed: ' . $e->getMessage();
+}
+}
+
+$sql3 = "SELECT * FROM tbl_consultant WHERE MrdNo='$MrdNo' AND VisitDate='$VisitDate'";
+$rncnt3 = getRow($sql3);
+$row3 = getRecord($sql3);
+if($rncnt3 > 0){
+    $sql = "UPDATE tbl_consultant SET Fname='$Fname',Mname='$Mname',Lname='$Lname',PatientName='$PatientName',Age='$Age',Gender='$Gender',Phone='$Phone',EmailId='$EmailId',Address='$Address',City='$City',RelativeComes='$RelativeComes',RelativeName='$RelativeName',Relationship='$Relationship',PatientWilling='$PatientWilling',Prognosis='$Prognosis',DSH='$DSH',Admission='$Admission',FollowUp='$FollowUp',Irregular='$Irregular',Medication='$Medication',Notes='$Notes',NotoriousChk='$NotoriousChk',Notorious='$Notorious',FollowUpDate='$FollowUpDate',Remark='$Remark',SpecialNote='$SpecialNote' WHERE MrdNo='$MrdNo' AND VisitDate='$VisitDate'";
+    $conn->query($sql);
+    $PostId = $row3['id'];
+    try {
+  $sql2 = "DELETE FROM tbl_consultant_treatments WHERE VisitDate='$VisitDate' AND MrdNo='$MrdNo'";
+  $conn->query($sql2);
+  if($number > 0)  
+            {  
+                for($i=0; $i<$number; $i++)  
+                {  
+                     if(trim($_POST["TreatName1"][$i] != ''))  
+                     {
+                        $TreatType1 = addslashes($_POST['TreatType1'][$i]);
+                        $TreatName1 = addslashes($_POST['TreatName1'][$i]);
+                        $TreatDose1 = addslashes($_POST['TreatDose1'][$i]);
+                        $TreatFreq1 = addslashes($_POST['TreatFreq1'][$i]);
+                        $TreatDur1 = addslashes($_POST['TreatDur1'][$i]);
+                        $TreatEye1 = addslashes($_POST['TreatEye1'][$i]);
+                        $sql33 = "INSERT INTO tbl_consultant_treatments (PostId,MrdNo,VisitDate,TreatType1,TreatName1,TreatDose1,TreatFreq1,TreatDur1,TreatEye1) VALUES (:PostId,:MrdNo,:VisitDate,:TreatType1,:TreatName1,:TreatDose1,:TreatFreq1,:TreatDur1,:TreatEye1)";
+$stmt = $conn->prepare($sql33);
+$stmt->bindParam(':PostId', $PostId);
+$stmt->bindParam(':MrdNo', $MrdNo);
+$stmt->bindParam(':VisitDate', $VisitDate);
+$stmt->bindParam(':TreatType1', $TreatType1);
+$stmt->bindParam(':TreatName1', $TreatName1);
+$stmt->bindParam(':TreatDose1', $TreatDose1);
+$stmt->bindParam(':TreatFreq1', $TreatFreq1);
+$stmt->bindParam(':TreatDur1', $TreatDur1);
+$stmt->bindParam(':TreatEye1', $TreatEye1);
+if ($stmt->execute()) {
+   echo "<script>alert('Record Saved Successfully!');window.location.href='../patientdetailform.php?mrd=$MrdNo&visitdate=$VisitDate';</script>";
+}
+} 
+
+}
+                     }
+                }//try
+
+catch (PDOException $e) {
+    echo 'Connection failed: ' . $e->getMessage();
+}
+}
+else{
+ try{
+ 	$sql = "INSERT INTO tbl_consultant (MrdNo,PatientId,VisitDate,Fname,Mname,Lname,PatientName,Age,Gender,Phone,EmailId,Address,City,RelativeComes,RelativeName,Relationship,PatientWilling,Prognosis,DSH,Admission,FollowUp,Irregular,Medication,Notes,NotoriousChk,Notorious,FollowUpDate,Remark,SpecialNote,CreatedDate,CreatedTime) VALUES (:MrdNo,:PatientId,:VisitDate,:Fname,:Mname,:Lname,:PatientName,:Age,:Gender,:Phone,:EmailId,:Address,:City,:RelativeComes,:RelativeName,:Relationship,:PatientWilling,:Prognosis,:DSH,:Admission,:FollowUp,:Irregular,:Medication,:Notes,:NotoriousChk,:Notorious,:FollowUpDate,:Remark,:SpecialNote,:CreatedDate,:CreatedTime)";
+$stmt = $conn->prepare($sql);
+$stmt->bindParam(':MrdNo', $MrdNo);
+$stmt->bindParam(':PatientId', $PatientId);
+$stmt->bindParam(':VisitDate', $VisitDate);
+$stmt->bindParam(':Fname', $Fname);
+$stmt->bindParam(':Gender', $Gender);
+$stmt->bindParam(':Age', $Age);
+$stmt->bindParam(':Mname', $Mname);
+$stmt->bindParam(':Lname', $Lname);
+$stmt->bindParam(':PatientName', $PatientName);
+$stmt->bindParam(':Phone', $Phone);
+$stmt->bindParam(':EmailId', $EmailId);
+$stmt->bindParam(':Address', $Address);
+$stmt->bindParam(':City', $City);
+$stmt->bindParam(':RelativeComes', $RelativeComes);
+$stmt->bindParam(':RelativeName', $RelativeName);
+$stmt->bindParam(':Relationship', $Relationship);
+$stmt->bindParam(':PatientWilling', $PatientWilling);
+$stmt->bindParam(':Prognosis', $Prognosis);
+$stmt->bindParam(':DSH', $DSH);
+$stmt->bindParam(':Admission', $Admission);
+$stmt->bindParam(':FollowUp', $FollowUp);
+$stmt->bindParam(':Irregular', $Irregular);
+$stmt->bindParam(':Medication', $Medication);
+$stmt->bindParam(':Notes', $Notes);
+$stmt->bindParam(':NotoriousChk', $NotoriousChk);
+$stmt->bindParam(':Notorious', $Notorious);
+$stmt->bindParam(':FollowUpDate', $FollowUpDate);
+$stmt->bindParam(':Remark', $Remark);
+$stmt->bindParam(':SpecialNote', $SpecialNote);
+$stmt->bindParam(':CreatedDate', $CreatedDate);
+$stmt->bindParam(':CreatedTime', $CreatedTime);
+if ($stmt->execute()) {
+$PostId = $conn->lastInsertId();
+		
+	try {
+  $sql2 = "DELETE FROM tbl_consultant_treatments WHERE VisitDate='$VisitDate' AND MrdNo='$MrdNo'";
+  $conn->query($sql2);
+  if($number > 0)  
+            {  
+                for($i=0; $i<$number; $i++)  
+                {  
+                     if(trim($_POST["TreatName1"][$i] != ''))  
+                     {
+                        $TreatType1 = addslashes($_POST['TreatType1'][$i]);
+                        $TreatName1 = addslashes($_POST['TreatName1'][$i]);
+                        $TreatDose1 = addslashes($_POST['TreatDose1'][$i]);
+                        $TreatFreq1 = addslashes($_POST['TreatFreq1'][$i]);
+                        $TreatDur1 = addslashes($_POST['TreatDur1'][$i]);
+                        $TreatEye1 = addslashes($_POST['TreatEye1'][$i]);
+                        $sql33 = "INSERT INTO tbl_consultant_treatments (PostId,MrdNo,VisitDate,TreatType1,TreatName1,TreatDose1,TreatFreq1,TreatDur1,TreatEye1) VALUES (:PostId,:MrdNo,:VisitDate,:TreatType1,:TreatName1,:TreatDose1,:TreatFreq1,:TreatDur1,:TreatEye1)";
+$stmt = $conn->prepare($sql33);
+$stmt->bindParam(':PostId', $PostId);
+$stmt->bindParam(':MrdNo', $MrdNo);
+$stmt->bindParam(':VisitDate', $VisitDate);
+$stmt->bindParam(':TreatType1', $TreatType1);
+$stmt->bindParam(':TreatName1', $TreatName1);
+$stmt->bindParam(':TreatDose1', $TreatDose1);
+$stmt->bindParam(':TreatFreq1', $TreatFreq1);
+$stmt->bindParam(':TreatDur1', $TreatDur1);
+$stmt->bindParam(':TreatEye1', $TreatEye1);
+if ($stmt->execute()) {
+   echo "<script>alert('Record Saved Successfully!');window.location.href='../patientdetailform.php';</script>";
+}
+} 
+
+}
+                     }
+                }//try
+
+catch (PDOException $e) {
+    echo 'Connection failed: ' . $e->getMessage();
+}
+
+ }
+}
+catch (PDOException $e) {
+    echo 'Connection failed: ' . $e->getMessage();
+}
+}
+}
+?>
